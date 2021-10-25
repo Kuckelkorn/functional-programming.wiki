@@ -9,3 +9,4 @@ Manieren om de data eventueel op te schonen.
 
 - datum in tekst analyseren en omzetten naar een bruikbare datum
 - bij de vraag of je de vraag wilt beantwoorden een boolean gebruiken
+- checken of iets een integer is zo niet de data niet meenemen
