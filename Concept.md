@@ -1,4 +1,4 @@
-# Op zoek naar inspirtatie
+# Op zoek naar inspiratie
 
 Op zoek naar nieuwsberichten die tot inspiratie kunnen leiden
 
