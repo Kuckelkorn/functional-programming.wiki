@@ -90,3 +90,31 @@ function toString(obj) {
     return obj;
 }
 ```
+## Vrijdag 29-10-21
+
+College gekregen over refactoring en debugging dus ben ik aan de slag gegaan met het opschonen van mijn code. 
+Vaak als iets niet werkte probeerde ik het op een andere manier en dan gaat er code door elkaar heen lopen. 
+Dat heb ik dus vandaag helemaal opgeschoond. Tevens heb ik ook de problemen binnen mijn vscode opgelost waardoor er niet automatisch werd geformat bij het opslaan. Hierdoor kan ik weer eslint gebruiken. 
+
+Vervolgens heb ik nog 2 functies voor het opschonen van een dataset gebruikt namelijk een datum als string omzetten naar een `Date` in JS. 
+```javascript
+function changeDate(string) {
+  const arr = string.split("/")
+  string = new Date(arr[2] + "-" + arr[1] + "-" + arr[0])
+  return string
+}
+```
+
+En een functie voor het verwijderen van een object uit een array als er antwoorden niet zijn ingevuld. Dit met deze code
+```javascript
+function delObject(arr){
+  arr  = arr.filter( 
+    obj => Object.values(obj).length > 13
+  )
+  return arr
+}
+```
+
+Het enige probleem met de bovenstaande stukjes code zijn dat er bepaalde dingen hardcoded zijn zoals het format van de datum in de string en de lengte van hoeveel values een object hoort te bevatten. 
+
+Ook heb ik vandaag een begin gemaakt met het opzoeken van onderwerpen waar wellicht een intressante dataset aan verbonden is die eventueel te gebruiken zou zijn voor volgende week. 
