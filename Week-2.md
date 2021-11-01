@@ -1,4 +1,6 @@
-# Maandag 01-11-21
+# Week 2
+
+## Maandag 01-11-21
 
 Vandaag heb ik een externe api gekozen om mee aan de slag te gaan. 
 Omdat ik fan ben van koken ben ik opzoek gegaan naar API's die betrekking hebben op eten en bijbehorende zaken. 
