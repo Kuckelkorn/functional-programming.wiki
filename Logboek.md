@@ -165,7 +165,7 @@ Daarnaast heb ik ook nog de mogelijkheid toegevoegd om via een input het ingredi
 
 Wat voor morgen op de planning staat is om te gaan kijken om een server op te zetten zodat ik met [dotenv](https://www.npmjs.com/package/dotenv) mijn API key in een `.env` file kan zetten zodat hij niet wordt geupload naar github. 
 
-##<a id="dag7"></a> Dinsdag 02-11-21
+## <a id="dag7"></a> Dinsdag 02-11-21
 
 Eerste gedeelte van de dag heb ik via node een server geprobeerd op te zetten zodat ik gebruik kan maken van dotenv. Dit is gelukt en is ook voor in de toekomst handiger wanneer later in de tech track gewerkt gaat worden met een framework. Echter ondervond ik nog wat problemen om de data door te sturen naar de client. Ik ben hierna verder gegaaan met hoe ik de data uit de API wil gaan verwerken. In plaats van dat ik naar alternatieven voor een ingredient ga zoeken ben ik van plan om een gebruiker te laten zoeken naar een recept en wanneer men op een recept klikt dat men andere gerechten krijgt die men kan proberen. 
 
