@@ -6,7 +6,8 @@ Een logboek van wat ik iedere dag heb gedaan
 * [Dag 4](#dag4)  
 * [Dag 5](#dag5)
 * [Dag 6](#dag6)
-* [Dag 7](#dag7)  
+* [Dag 7](#dag7)
+* [Dag 8](#dag8)  
 
 
 
@@ -170,3 +171,11 @@ Wat voor morgen op de planning staat is om te gaan kijken om een server op te ze
 Eerste gedeelte van de dag heb ik via node een server geprobeerd op te zetten zodat ik gebruik kan maken van dotenv. Dit is gelukt en is ook voor in de toekomst handiger wanneer later in de tech track gewerkt gaat worden met een framework. Echter ondervond ik nog wat problemen om de data door te sturen naar de client. Ik ben hierna verder gegaaan met hoe ik de data uit de API wil gaan verwerken. In plaats van dat ik naar alternatieven voor een ingredient ga zoeken ben ik van plan om een gebruiker te laten zoeken naar een recept en wanneer men op een recept klikt dat men andere gerechten krijgt die men kan proberen. 
 
 Het plan voor morgen is om dat volledig werkend te krijgen en lichtelijk te gaan werken aan de css. Voor de rest wil ik graag mijn hele wiki op orde krijgen net zoals de readme. 
+
+## <a id="dag8"></a> Woensdag 03-11-21
+
+Vandaag heb ik met verschillende routes van de API een functie gemaakt die eerst een recept kan opzoeken en vervolgens alternatieven kan geven voor dat recept. Daarnaast heb ik modules aangebracht om de code op te schonen. Daarvan was het grootste probleem dat ik aan de html het type module moest meegeven voordat de js werd geladen. 
+
+Na de code werkend te hebben gekregen ben ik begonnen aan een template maken voor mijn wiki en readme. Naar aanleiding van het gastcollege van Deanna. 
+
+Voor morgen wil ik de volledige wiki en readme af hebben en mocht er nog tijd over zijn mijn code verder refactoren zover het mogelijk is en daarbij een goede practice hanteren. 
