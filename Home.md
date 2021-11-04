@@ -3,13 +3,7 @@ Welcome to the FunctionalProgramming tech track wiki! written by [Remco Kuckelko
 ***
 
 # Table of contents 
-
 * [Detailed description of the assignment]()
-
-* [Logbook]()
-
 * [The code]()
-> - [Receiving the data]()
-> - [Cleaning the data]()
-
+* [Logbook]()
 * [Reflection]()
