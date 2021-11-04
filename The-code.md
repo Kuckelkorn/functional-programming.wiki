@@ -85,5 +85,3 @@ function LowercaseAnswers(obj) {
   return obj
 }
 ``` 
-
-# Using the data
